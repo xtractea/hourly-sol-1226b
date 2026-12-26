@@ -55,3 +55,8 @@ momentum; cut holdings that break their trailing stop.
 node main.ts            # speaks bars-replay/v1 on stdin/stdout
 node <kit>/cli/makefun.mjs grade-local --kit <kit> --bot . --driver process --worktree
 ```
+
+
+[![make.fun](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e)
+![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e/xtractea/hourly-sol-1226b/rank.svg)
+![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e/xtractea/hourly-sol-1226b/reward.svg)
